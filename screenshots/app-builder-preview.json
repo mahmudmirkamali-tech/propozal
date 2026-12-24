@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "برای شما",
+      "hasCanvas": false,
+      "bodyTextLen": 148,
+      "bodyTextHash": "04c8aa93b5a4c42bb3eb15b5d651c7180e7497e19ccb59fad409319c902dc5f4",
+      "bodyTextPrefix": "مقدمهٔ جلسه برای شما مخاطب برای شما جلد مقدمهٔ جلسه برای شما چند",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "برای شما",
+      "hasCanvas": false,
+      "bodyTextLen": 127,
+      "bodyTextHash": "9a3b599ecdcd2275e326bad6f8a456902d48f6af74261304865c5cf74165e591",
+      "bodyTextPrefix": "مخاطب برای شما جلد مقدمهٔ جلسه برای شما چند صفحه، پیش از آن‌که ج",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

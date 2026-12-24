@@ -1,0 +1,94 @@
+@import "tailwindcss";
+@import "@fontsource-variable/vazirmatn";
+@import "@fontsource-variable/markazi-text";
+
+@theme {
+  --color-bg: #f6f3ee;
+  --color-fg: #1a1916;
+  --color-muted: #5c564e;
+  --color-accent: #6e2c2c;
+  --color-on-accent: #f8f4ef;
+  --color-surface: #ece7df;
+  --color-line: #ddd6cb;
+  --color-gold: #5a4632;
+  --font-sans: "Vazirmatn Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Markazi Text Variable", "Vazirmatn Variable", serif;
+  --radius-pill: 999px;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background: var(--color-bg);
+    color: var(--color-fg);
+  }
+
+  body {
+    min-height: 100dvh;
+    background: var(--color-bg);
+    color: var(--color-fg);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  ::selection {
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+}
+
+body::before {
+  content: "";
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+.spine {
+  writing-mode: vertical-rl;
+}
+
+.rise > * {
+  animation: rise 680ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+.rise > *:nth-child(1) { animation-delay: 0ms; }
+.rise > *:nth-child(2) { animation-delay: 80ms; }
+.rise > *:nth-child(3) { animation-delay: 160ms; }
+.rise > *:nth-child(4) { animation-delay: 240ms; }
+.rise > *:nth-child(5) { animation-delay: 320ms; }
+.rise > *:nth-child(6) { animation-delay: 400ms; }
+.rise > *:nth-child(7) { animation-delay: 480ms; }
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise > * {
+    animation: none;
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
